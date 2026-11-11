@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "pfa-guaranteed-lesion-volume: guaranteed bounds on the lesion volume in finite element models of cardiac pulsed field ablation"
+authors:
+  - family-names: Talleb
+    given-names: Hakeim
+    orcid: "https://orcid.org/0000-0002-2734-6242"
+    affiliation: "Sorbonne Université, CNRS, Laboratoire de Génie Electrique et Electronique de Paris, 75252, Paris, France ; Université Paris-Saclay, CentraleSupélec, CNRS, Laboratoire de Génie Electrique et Electronique de Paris, 91192, Gif-sur-Yvette, France"
+version: 1.0.0
+date-released: 2026-11-11
+license: MIT
+repository-code: "https://github.com/tallebhakeim/pfa-guaranteed-lesion-volume"

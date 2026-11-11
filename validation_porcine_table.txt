@@ -1,0 +1,41 @@
+VALIDATION PORCINE (capsule 2,67 mm x 3,5 mm, apex a 0,5 mm, loi de Kos nominale s0 = 0,35 S/m, A = 2,3 ; pave s0 {0,2 ; 0,5} x A {1,8 ; 2,8})
+Verma 2023 (JCE) : courant de crete -> tension trouvee ; mesure TTC vs modele (profondeur, largeur = diametre max de la lesion, volume)
+
+I = 19 A  (V0 = 2402 V, N = 3024365, ecart garanti 0.036, eta2 = 0.206)
+  mesure : profondeur 5.7 +/- 1.5 mm, largeur 5.8 +/- 1.6 mm (n = 14), volume demi-ellipsoide 100 mm3 (article : 50.2)
+  seuil   prof. nominale [pave]      diam. nominal [pave]     volume nominal [pave]      volume GARANTI (discretisation, loi nominale)
+   300 V/cm   8.81 [7.56 ; 9.97] mm   19.54 [17.24 ; 24.17] mm    1965 [1266 ; 4041] mm3   [1461 ; 2571] mm3
+   416 V/cm   7.20 [6.13 ; 9.69] mm   15.67 [13.81 ; 18.78] mm     971 [627 ; 1929] mm3   [711 ; 1283] mm3
+   535 V/cm   5.98 [5.08 ; 7.81] mm   13.23 [11.59 ; 15.68] mm     550 [350 ; 1046] mm3   [395 ; 736] mm3
+   700 V/cm   4.78 [4.07 ; 6.15] mm   11.04 [9.54 ; 13.10] mm     291 [182 ; 546] mm3   [206 ; 396] mm3
+   900 V/cm   3.86 [3.27 ; 4.87] mm    9.33 [7.95 ; 11.18] mm     161 [99 ; 302] mm3   [114 ; 220] mm3
+
+I = 22 A  (V0 = 2771 V, N = 2921574, ecart garanti 0.0501, eta2 = 0.286)
+  mesure : profondeur 7.2 +/- 2.0 mm, largeur 7.0 +/- 1.7 mm (n = 16), volume demi-ellipsoide 185 mm3 (article : 92.4)
+  seuil   prof. nominale [pave]      diam. nominal [pave]     volume nominal [pave]      volume GARANTI (discretisation, loi nominale)
+   300 V/cm   9.38 [8.04 ; 9.97] mm   21.38 [18.76 ; 27.09] mm    2601 [1643 ; 5357] mm3   [1914 ; 3434] mm3
+   416 V/cm   7.78 [6.60 ; 9.97] mm   17.07 [15.00 ; 20.70] mm    1270 [809 ; 2643] mm3   [922 ; 1690] mm3
+   535 V/cm   6.50 [5.49 ; 8.63] mm   14.37 [12.56 ; 17.18] mm     717 [453 ; 1416] mm3   [511 ; 966] mm3
+   700 V/cm   5.24 [4.41 ; 6.79] mm   11.98 [10.34 ; 14.29] mm     380 [236 ; 732] mm3   [267 ; 520] mm3
+   900 V/cm   4.25 [3.60 ; 5.40] mm   10.13 [8.64 ; 12.18] mm     211 [129 ; 403] mm3   [149 ; 290] mm3
+
+I = 25 A  (V0 = 3140 V, N = 2960700, ecart garanti 0.0634, eta2 = 0.363)
+  mesure : profondeur 8.2 +/- 1.6 mm, largeur 7.2 +/- 1.6 mm (n = 18), volume demi-ellipsoide 223 mm3 (article : 111.3)
+  seuil   prof. nominale [pave]      diam. nominal [pave]     volume nominal [pave]      volume GARANTI (discretisation, loi nominale)
+   300 V/cm   9.86 [8.44 ; 9.97] mm   23.17 [20.23 ; 30.10] mm    3345 [2067 ; 6848] mm3   [2447 ; 4402] mm3
+   416 V/cm   8.27 [7.01 ; 9.97] mm   18.41 [16.11 ; 22.68] mm    1608 [1012 ; 3412] mm3   [1164 ; 2144] mm3
+   535 V/cm   6.95 [5.91 ; 9.39] mm   15.46 [13.48 ; 18.68] mm     904 [565 ; 1855] mm3   [643 ; 1220] mm3
+   700 V/cm   5.64 [4.75 ; 7.44] mm   12.88 [11.11 ; 15.43] mm     479 [295 ; 947] mm3   [336 ; 656] mm3
+   900 V/cm   4.60 [3.87 ; 5.92] mm   10.89 [9.27 ; 13.12] mm     267 [162 ; 519] mm3   [188 ; 366] mm3
+
+Miklavcic 2024 : tip 5 mm, 1500 V (I modele 12.88 A), mesure 4-5 mm de profondeur a 8 trains ; seuils ajustes 8 trains 417 (24 h) / 484 (7 j) / 457 V/cm (6 sem)
+   300 V/cm  prof.  6.82 mm  diam. 15.12 mm  volume   821 mm3  garanti [586 ; 1107]
+   416 V/cm  prof.  5.33 mm  diam. 12.00 mm  volume   391 mm3  garanti [271 ; 539]
+   535 V/cm  prof.  4.30 mm  diam.  9.97 mm  volume   212 mm3  garanti [142 ; 299]
+   700 V/cm  prof.  3.36 mm  diam.  8.12 mm  volume   106 mm3  garanti [68 ; 153]
+   900 V/cm  prof.  2.63 mm  diam.  6.70 mm  volume    55 mm3  garanti [35 ; 81]
+   417 V/cm  prof.  5.32 mm  diam. 11.98 mm  volume   389 mm3  garanti [269 ; 536]
+   457 V/cm  prof.  4.94 mm  diam. 11.21 mm  volume   313 mm3  garanti [214 ; 434]
+   484 V/cm  prof.  4.69 mm  diam. 10.74 mm  volume   272 mm3  garanti [184 ; 380]
+
+temps total 3151 s

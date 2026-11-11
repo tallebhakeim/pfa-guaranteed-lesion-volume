@@ -1,0 +1,42 @@
+V0 de reference (22 A, loi nominale) : 2771.37 V
+[uniform 0] nt=     941 gap=3.513e+02 eta2=2.01e+03 vol 746 [0;16675] 0 s
+[uniform 1] nt=    3500 gap=1.074e+02 eta2=613 vol 735 [0;8557] 0 s
+[uniform 2] nt=   13503 gap=2.669e+01 eta2=153 vol 718 [0;4294] 1 s
+[uniform 3] nt=   53061 gap=7.291e+00 eta2=41.7 vol 716 [55;2597] 6 s
+[uniform 4] nt=  210758 gap=1.805e+00 eta2=10.3 vol 717 [187;1725] 17 s
+[uniform 5] nt=  840337 gap=4.569e-01 eta2=2.61 vol 716 [333;1292] 74 s
+[linear 0] nt=     941 gap=2.887e+02 eta2=1.65e+03 I=19.7914/18.4837 vol 838 [0;14534] Emax=10585 niveau 0 s
+[linear 1] nt=    1457 gap=1.124e+02 eta2=643 I=19.7688/19.2601 vol 878 [0;8670] Emax=10795 niveau 0 s
+[linear 2] nt=    2934 gap=4.481e+01 eta2=256 I=19.7394/19.5369 vol 808 [0;5416] Emax=11234 niveau 0 s
+[linear 3] nt=    6786 gap=1.829e+01 eta2=105 I=19.7229/19.6402 vol 809 [47;3650] Emax=11483 niveau 0 s
+[linear 4] nt=   15823 gap=7.632e+00 eta2=43.6 I=19.7136/19.6792 vol 832 [128;2680] Emax=11558 niveau 1 s
+[linear 5] nt=   38153 gap=3.142e+00 eta2=18 I=19.7102/19.6960 vol 828 [229;2063] Emax=11741 niveau 2 s
+[linear 6] nt=   91709 gap=1.307e+00 eta2=7.47 I=19.7085/19.7026 vol 827 [335;1676] Emax=11770 niveau 5 s
+[linear 7] nt=  218345 gap=5.445e-01 eta2=3.11 I=19.7079/19.7055 vol 827 [431;1422] Emax=11927 niveau 9 s
+[linear 8] nt=  524289 gap=2.272e-01 eta2=1.3 I=19.7076/19.7066 vol 827 [515;1251] Emax=12002 niveau 22 s
+[linear] R dans [140.6238 ; 140.6312] ohm ; V0/I primal 140.6238, dual 140.6312
+[ref 0] nt=     941 gap=3.513e+02 eta2=2.01e+03 I=22.0836/20.4581 vol 746 [0;16675] Emax=9953 niveau 0 s
+[ref 1] nt=    1449 gap=1.381e+02 eta2=789 I=22.0640/21.4289 vol 738 [0;9615] Emax=10843 niveau 0 s
+[ref 2] nt=    2928 gap=5.643e+01 eta2=322 I=22.0278/21.7687 vol 727 [0;6126] Emax=11376 niveau 0 s
+[ref 3] nt=    6540 gap=2.339e+01 eta2=134 I=22.0063/21.8991 vol 719 [0;4054] Emax=11657 niveau 1 s
+[ref 4] nt=   15679 gap=9.496e+00 eta2=54.3 I=21.9963/21.9527 vol 718 [39;2848] Emax=12138 niveau 1 s
+[ref 5] nt=   37694 gap=3.926e+00 eta2=22.4 I=21.9914/21.9734 vol 713 [107;2128] Emax=12168 niveau 4 s
+[ref 6] nt=   89977 gap=1.632e+00 eta2=9.33 I=21.9896/21.9822 vol 717 [199;1682] Emax=12482 niveau 12 s
+[ref 7] nt=  215790 gap=6.770e-01 eta2=3.87 I=21.9888/21.9857 vol 718 [293;1387] Emax=12719 niveau 16 s
+[ref 8] nt=  515542 gap=2.834e-01 eta2=1.62 I=21.9885/21.9872 vol 717 [378;1194] Emax=12934 niveau 38 s
+[ref 9] nt= 1227364 gap=1.187e-01 eta2=0.678 I=21.9883/21.9878 vol 716 [451;1060] Emax=13180 niveau 80 s
+[ref 10] nt= 2921566 gap=5.009e-02 eta2=0.286 I=21.9883/21.9880 vol 717 [511;966] Emax=13271 niveau 200 s
+[ref 11] nt= 6918184 gap=2.156e-02 eta2=0.123 I=21.9882/21.9881 vol 717 [557;901] Emax=13275 niveau 648 s
+[hemi 0] nt=     967 gap=4.127e+02 eta2=2.36e+03 I=23.0417/21.1346 vol 736 [0;18867] Emax=11494 niveau 0 s
+[hemi 1] nt=    1524 gap=1.589e+02 eta2=908 I=22.9854/22.2551 vol 738 [0;10562] Emax=16466 niveau 0 s
+[hemi 2] nt=    2960 gap=6.838e+01 eta2=391 I=22.9467/22.6329 vol 761 [0;6914] Emax=20663 niveau 0 s
+[hemi 3] nt=    6667 gap=2.824e+01 eta2=161 I=22.9139/22.7842 vol 751 [0;4462] Emax=26817 niveau 1 s
+[hemi 4] nt=   15342 gap=1.177e+01 eta2=67.2 I=22.9028/22.8489 vol 734 [22;3166] Emax=35083 niveau 1 s
+[hemi 5] nt=   36859 gap=4.941e+00 eta2=28.2 I=22.8969/22.8742 vol 730 [82;2334] Emax=43947 niveau 3 s
+[hemi 6] nt=   86757 gap=2.073e+00 eta2=11.8 I=22.8944/22.8849 vol 730 [170;1825] Emax=63062 niveau 9 s
+[hemi 7] nt=  206088 gap=8.684e-01 eta2=4.96 I=22.8934/22.8894 vol 729 [267;1494] Emax=73885 niveau 14 s
+[hemi 8] nt=  488125 gap=3.702e-01 eta2=2.12 I=22.8929/22.8912 vol 729 [356;1273] Emax=81750 niveau 37 s
+[hemi 9] nt= 1145227 gap=1.640e-01 eta2=0.937 I=22.8928/22.8920 vol 729 [430;1127] Emax=81900 niveau 88 s
+[hemi 10] nt= 2620762 gap=7.867e-02 eta2=0.45 I=22.8927/22.8923 vol 729 [487;1031] Emax=79679 niveau 339 s
+[hemi 11] nt= 5654971 gap=4.278e-02 eta2=0.244 I=22.8927/22.8925 vol 729 [527;971] Emax=80228 niveau 494 s
+exit 0

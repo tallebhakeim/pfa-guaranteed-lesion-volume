@@ -1,0 +1,12 @@
+{
+ "table_margin_W": 2.4791760500969765e-05,
+ "sagitta_max_m": 1.1713146424606877e-08,
+ "n_arc_edges": 1745,
+ "shell_gap_pct": 3.1590136229452734,
+ "far_gap_pct": 49.883262883480235,
+ "mesh30k_nt": 37694,
+ "mesh30k_level": 5,
+ "hemi_edge_gap_pct": 27.38592842295285,
+ "hemi_hmin_m": 6.674284072752405e-07,
+ "ref_hmin_m": 7.97273436737989e-07
+}

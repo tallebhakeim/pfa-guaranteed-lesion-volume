@@ -1,0 +1,22 @@
+{
+  "title": "pfa-guaranteed-lesion-volume: code of \"Guaranteed bounds on the lesion volume in finite element models of cardiac pulsed field ablation\"",
+  "description": "Python code of the article \"Guaranteed bounds on the lesion volume in finite element models of cardiac pulsed field ablation\" (H. Talleb, Computer Methods and Programs in Biomedicine (submitted)). Axisymmetric electroquasistatic model of a focal pulsed field ablation catheter with a field-dependent myocardial conductivity. A conforming finite element potential and a divergence-free current density give an upper and a lower bound of the energy; strong convexity and Chebyshev's inequality turn the gap into a guaranteed two-sided interval for the lesion volume; the local terms of the gap drive an adaptive mesh refinement. The repository contains the solver, the scripts of every run of the article, the stored results and the figure scripts.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Talleb, Hakeim",
+      "affiliation": "Sorbonne Université, CNRS, Laboratoire de Génie Electrique et Electronique de Paris, 75252, Paris, France ; Université Paris-Saclay, CentraleSupélec, CNRS, Laboratoire de Génie Electrique et Electronique de Paris, 91192, Gif-sur-Yvette, France",
+      "orcid": "0000-0002-2734-6242"
+    }
+  ],
+  "keywords": [
+    "pulsed field ablation",
+    "irreversible electroporation",
+    "finite element method",
+    "a posteriori error estimation",
+    "guaranteed bounds",
+    "adaptive mesh refinement",
+    "lesion volume"
+  ]
+}

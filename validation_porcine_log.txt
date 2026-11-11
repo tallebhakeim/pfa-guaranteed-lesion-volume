@@ -1,0 +1,171 @@
+geometrie : capsule, diametre 2.67 mm, sommet z = 3.00 mm, apex z = -0.50 mm
+
+=== Verma 19 A
+    recherche de tension : V=1500.0 V -> I=11.716 A (cible 19.0)
+    recherche de tension : V=2432.5 V -> I=19.241 A (cible 19.0)
+    recherche de tension : V=2402.0 V -> I=18.994 A (cible 19.0)
+  loi nominale, V0 = 2402 V, raffinement jusqu'a 1500000 triangles
+      [0] nt=     941 gap=2.622e+02 I=19.074 A
+      [1] nt=    1451 gap=1.011e+02 I=19.055 A
+      [2] nt=    2966 gap=4.083e+01 I=19.026 A
+      [3] nt=    6802 gap=1.682e+01 I=19.006 A
+      [4] nt=   16141 gap=6.896e+00 I=18.998 A
+      [5] nt=   38943 gap=2.829e+00 I=18.994 A
+      [6] nt=   93272 gap=1.176e+00 I=18.992 A
+      [7] nt=  223569 gap=4.884e-01 I=18.992 A
+      [8] nt=  534371 gap=2.045e-01 I=18.992 A
+      [9] nt= 1274288 gap=8.585e-02 I=18.991 A
+      [10] nt= 3024365 gap=3.605e-02 I=18.991 A
+    recherche de tension : V=2402.0 V -> I=16.606 A (cible 19.0)
+    recherche de tension : V=2748.3 V -> I=19.042 A (cible 19.0)
+    recherche de tension : V=2742.2 V -> I=18.999 A (cible 19.0)
+  pave s0=0.2 A=1.8 : V0 = 2742 V
+      nt=528265 I=18.997 prof=7.81 diam=15.68 vol=1046 [557;1744]
+    recherche de tension : V=2402.0 V -> I=17.557 A (cible 19.0)
+    recherche de tension : V=2599.5 V -> I=19.044 A (cible 19.0)
+    recherche de tension : V=2593.5 V -> I=18.999 A (cible 19.0)
+  pave s0=0.2 A=2.8 : V0 = 2594 V
+      nt=554949 I=18.996 prof=7.07 diam=14.52 vol=820 [404;1426]
+    recherche de tension : V=2402.0 V -> I=19.677 A (cible 19.0)
+    recherche de tension : V=2319.5 V -> I=18.988 A (cible 19.0)
+  pave s0=0.5 A=1.8 : V0 = 2319 V
+      nt=513173 I=18.985 prof=5.51 diam=12.62 vol=452 [259;715]
+    recherche de tension : V=2402.0 V -> I=21.231 A (cible 19.0)
+    recherche de tension : V=2149.6 V -> I=18.930 A (cible 19.0)
+    recherche de tension : V=2157.6 V -> I=19.002 A (cible 19.0)
+  pave s0=0.5 A=2.8 : V0 = 2158 V
+      nt=483060 I=19.000 prof=5.08 diam=11.59 vol=350 [178;596]
+  nominal : {'300': (8.81, 19.54, 1965, 1461, 2571), '416': (7.2, 15.67, 971, 711, 1283), '535': (5.98, 13.23, 550, 395, 736), '700': (4.78, 11.04, 291, 206, 396), '900': (3.86, 9.33, 161, 114, 220)}
+  (905 s)
+
+=== Verma 22 A
+    recherche de tension : V=1500.0 V -> I=11.716 A (cible 22.0)
+    recherche de tension : V=2816.6 V -> I=22.359 A (cible 22.0)
+    recherche de tension : V=2771.4 V -> I=21.991 A (cible 22.0)
+  loi nominale, V0 = 2771 V, raffinement jusqu'a 1500000 triangles
+      [0] nt=     941 gap=3.513e+02 I=22.084 A
+      [1] nt=    1449 gap=1.381e+02 I=22.064 A
+      [2] nt=    2928 gap=5.643e+01 I=22.028 A
+      [3] nt=    6540 gap=2.339e+01 I=22.006 A
+      [4] nt=   15679 gap=9.496e+00 I=21.996 A
+      [5] nt=   37694 gap=3.926e+00 I=21.991 A
+      [6] nt=   89977 gap=1.632e+00 I=21.990 A
+      [7] nt=  215790 gap=6.770e-01 I=21.989 A
+      [8] nt=  515542 gap=2.834e-01 I=21.988 A
+      [9] nt= 1227364 gap=1.187e-01 I=21.988 A
+      [10] nt= 2921574 gap=5.009e-02 I=21.988 A
+    recherche de tension : V=2771.4 V -> I=19.205 A (cible 22.0)
+    recherche de tension : V=3174.8 V -> I=22.049 A (cible 22.0)
+    recherche de tension : V=3167.7 V -> I=21.999 A (cible 22.0)
+  pave s0=0.2 A=1.8 : V0 = 3168 V
+      nt=536650 I=21.996 prof=8.63 diam=17.18 vol=1416 [752;2369]
+    recherche de tension : V=2771.4 V -> I=20.341 A (cible 22.0)
+    recherche de tension : V=2997.5 V -> I=22.049 A (cible 22.0)
+    recherche de tension : V=2990.7 V -> I=21.999 A (cible 22.0)
+  pave s0=0.2 A=2.8 : V0 = 2991 V
+      nt=546556 I=21.996 prof=7.75 diam=15.83 vol=1089 [531;1909]
+    recherche de tension : V=2771.4 V -> I=22.760 A (cible 22.0)
+    recherche de tension : V=2678.9 V -> I=21.987 A (cible 22.0)
+  pave s0=0.5 A=1.8 : V0 = 2679 V
+      nt=503084 I=21.984 prof=5.99 diam=13.72 vol=587 [333;935]
+    recherche de tension : V=2771.4 V -> I=24.609 A (cible 22.0)
+    recherche de tension : V=2477.6 V -> I=21.921 A (cible 22.0)
+    recherche de tension : V=2486.5 V -> I=22.003 A (cible 22.0)
+  pave s0=0.5 A=2.8 : V0 = 2487 V
+      nt=496450 I=21.999 prof=5.49 diam=12.56 vol=453 [230;770]
+  nominal : {'300': (9.38, 21.38, 2601, 1914, 3434), '416': (7.78, 17.07, 1270, 922, 1690), '535': (6.5, 14.37, 717, 511, 966), '700': (5.24, 11.98, 380, 267, 520), '900': (4.25, 10.13, 211, 149, 290)}
+  (1759 s)
+
+=== Verma 25 A
+    recherche de tension : V=1500.0 V -> I=11.716 A (cible 25.0)
+    recherche de tension : V=3200.7 V -> I=25.485 A (cible 25.0)
+    recherche de tension : V=3139.7 V -> I=24.989 A (cible 25.0)
+  loi nominale, V0 = 3140 V, raffinement jusqu'a 1500000 triangles
+      [0] nt=     941 gap=4.533e+02 I=25.093 A
+      [1] nt=    1453 gap=1.771e+02 I=25.070 A
+      [2] nt=    2899 gap=7.330e+01 I=25.030 A
+      [3] nt=    6589 gap=2.980e+01 I=25.006 A
+      [4] nt=   15820 gap=1.224e+01 I=24.994 A
+      [5] nt=   38116 gap=5.001e+00 I=24.989 A
+      [6] nt=   91249 gap=2.067e+00 I=24.987 A
+      [7] nt=  218910 gap=8.612e-01 I=24.986 A
+      [8] nt=  521224 gap=3.605e-01 I=24.985 A
+      [9] nt= 1243340 gap=1.512e-01 I=24.985 A
+      [10] nt= 2960700 gap=6.344e-02 I=24.985 A
+    recherche de tension : V=3139.7 V -> I=21.802 A (cible 25.0)
+    recherche de tension : V=3600.3 V -> I=25.056 A (cible 25.0)
+    recherche de tension : V=3592.3 V -> I=24.999 A (cible 25.0)
+  pave s0=0.2 A=1.8 : V0 = 3592 V
+      nt=534416 I=24.996 prof=9.39 diam=18.68 vol=1855 [977;3109]
+    recherche de tension : V=3139.7 V -> I=23.126 A (cible 25.0)
+    recherche de tension : V=3394.1 V -> I=25.055 A (cible 25.0)
+    recherche de tension : V=3386.7 V -> I=24.998 A (cible 25.0)
+  pave s0=0.2 A=2.8 : V0 = 3387 V
+      nt=535587 I=24.995 prof=8.30 diam=17.11 vol=1397 [672;2472]
+    recherche de tension : V=3139.7 V -> I=25.841 A (cible 25.0)
+    recherche de tension : V=3037.6 V -> I=24.986 A (cible 25.0)
+  pave s0=0.5 A=1.8 : V0 = 3038 V
+      nt=502752 I=24.982 prof=6.45 diam=14.74 vol=737 [415;1179]
+    recherche de tension : V=3139.7 V -> I=27.988 A (cible 25.0)
+    recherche de tension : V=2804.6 V -> I=24.913 A (cible 25.0)
+    recherche de tension : V=2814.4 V -> I=25.003 A (cible 25.0)
+  pave s0=0.5 A=2.8 : V0 = 2814 V
+      nt=488431 I=24.999 prof=5.91 diam=13.48 vol=565 [284;969]
+  nominal : {'300': (9.86, 23.17, 3345, 2447, 4402), '416': (8.27, 18.41, 1608, 1164, 2144), '535': (6.95, 15.46, 904, 643, 1220), '700': (5.64, 12.88, 479, 336, 656), '900': (4.6, 10.89, 267, 188, 366)}
+  (2658 s)
+
+=== Miklavcic 2024 : tip 5 mm, 1500 V
+      [0] nt=    1022 gap=1.334e+02 I=12.934 A
+      [1] nt=    1648 gap=5.239e+01 I=12.921 A
+      [2] nt=    3255 gap=2.186e+01 I=12.903 A
+      [3] nt=    7301 gap=9.140e+00 I=12.894 A
+      [4] nt=   17175 gap=3.797e+00 I=12.889 A
+      [5] nt=   40847 gap=1.567e+00 I=12.886 A
+      [6] nt=   97782 gap=6.528e-01 I=12.885 A
+      [7] nt=  233444 gap=2.729e-01 I=12.885 A
+      [8] nt=  557446 gap=1.139e-01 I=12.885 A
+      [9] nt= 1332014 gap=4.762e-02 I=12.884 A
+      [10] nt= 3162638 gap=2.007e-02 I=12.884 A
+  nominal : {'300': (6.82, 15.12, 821), '416': (5.33, 12.0, 391), '535': (4.3, 9.97, 212), '700': (3.36, 8.12, 106), '900': (2.63, 6.7, 55), '417': (5.32, 11.98, 389), '457': (4.94, 11.21, 313), '484': (4.69, 10.74, 272)}
+VALIDATION PORCINE (capsule 2,67 mm x 3,5 mm, apex a 0,5 mm, loi de Kos nominale s0 = 0,35 S/m, A = 2,3 ; pave s0 {0,2 ; 0,5} x A {1,8 ; 2,8})
+Verma 2023 (JCE) : courant de crete -> tension trouvee ; mesure TTC vs modele (profondeur, largeur = diametre max de la lesion, volume)
+
+I = 19 A  (V0 = 2402 V, N = 3024365, ecart garanti 0.036, eta2 = 0.206)
+  mesure : profondeur 5.7 +/- 1.5 mm, largeur 5.8 +/- 1.6 mm (n = 14), volume demi-ellipsoide 100 mm3 (article : 50.2)
+  seuil   prof. nominale [pave]      diam. nominal [pave]     volume nominal [pave]      volume GARANTI (discretisation, loi nominale)
+   300 V/cm   8.81 [7.56 ; 9.97] mm   19.54 [17.24 ; 24.17] mm    1965 [1266 ; 4041] mm3   [1461 ; 2571] mm3
+   416 V/cm   7.20 [6.13 ; 9.69] mm   15.67 [13.81 ; 18.78] mm     971 [627 ; 1929] mm3   [711 ; 1283] mm3
+   535 V/cm   5.98 [5.08 ; 7.81] mm   13.23 [11.59 ; 15.68] mm     550 [350 ; 1046] mm3   [395 ; 736] mm3
+   700 V/cm   4.78 [4.07 ; 6.15] mm   11.04 [9.54 ; 13.10] mm     291 [182 ; 546] mm3   [206 ; 396] mm3
+   900 V/cm   3.86 [3.27 ; 4.87] mm    9.33 [7.95 ; 11.18] mm     161 [99 ; 302] mm3   [114 ; 220] mm3
+
+I = 22 A  (V0 = 2771 V, N = 2921574, ecart garanti 0.0501, eta2 = 0.286)
+  mesure : profondeur 7.2 +/- 2.0 mm, largeur 7.0 +/- 1.7 mm (n = 16), volume demi-ellipsoide 185 mm3 (article : 92.4)
+  seuil   prof. nominale [pave]      diam. nominal [pave]     volume nominal [pave]      volume GARANTI (discretisation, loi nominale)
+   300 V/cm   9.38 [8.04 ; 9.97] mm   21.38 [18.76 ; 27.09] mm    2601 [1643 ; 5357] mm3   [1914 ; 3434] mm3
+   416 V/cm   7.78 [6.60 ; 9.97] mm   17.07 [15.00 ; 20.70] mm    1270 [809 ; 2643] mm3   [922 ; 1690] mm3
+   535 V/cm   6.50 [5.49 ; 8.63] mm   14.37 [12.56 ; 17.18] mm     717 [453 ; 1416] mm3   [511 ; 966] mm3
+   700 V/cm   5.24 [4.41 ; 6.79] mm   11.98 [10.34 ; 14.29] mm     380 [236 ; 732] mm3   [267 ; 520] mm3
+   900 V/cm   4.25 [3.60 ; 5.40] mm   10.13 [8.64 ; 12.18] mm     211 [129 ; 403] mm3   [149 ; 290] mm3
+
+I = 25 A  (V0 = 3140 V, N = 2960700, ecart garanti 0.0634, eta2 = 0.363)
+  mesure : profondeur 8.2 +/- 1.6 mm, largeur 7.2 +/- 1.6 mm (n = 18), volume demi-ellipsoide 223 mm3 (article : 111.3)
+  seuil   prof. nominale [pave]      diam. nominal [pave]     volume nominal [pave]      volume GARANTI (discretisation, loi nominale)
+   300 V/cm   9.86 [8.44 ; 9.97] mm   23.17 [20.23 ; 30.10] mm    3345 [2067 ; 6848] mm3   [2447 ; 4402] mm3
+   416 V/cm   8.27 [7.01 ; 9.97] mm   18.41 [16.11 ; 22.68] mm    1608 [1012 ; 3412] mm3   [1164 ; 2144] mm3
+   535 V/cm   6.95 [5.91 ; 9.39] mm   15.46 [13.48 ; 18.68] mm     904 [565 ; 1855] mm3   [643 ; 1220] mm3
+   700 V/cm   5.64 [4.75 ; 7.44] mm   12.88 [11.11 ; 15.43] mm     479 [295 ; 947] mm3   [336 ; 656] mm3
+   900 V/cm   4.60 [3.87 ; 5.92] mm   10.89 [9.27 ; 13.12] mm     267 [162 ; 519] mm3   [188 ; 366] mm3
+
+Miklavcic 2024 : tip 5 mm, 1500 V (I modele 12.88 A), mesure 4-5 mm de profondeur a 8 trains ; seuils ajustes 8 trains 417 (24 h) / 484 (7 j) / 457 V/cm (6 sem)
+   300 V/cm  prof.  6.82 mm  diam. 15.12 mm  volume   821 mm3  garanti [586 ; 1107]
+   416 V/cm  prof.  5.33 mm  diam. 12.00 mm  volume   391 mm3  garanti [271 ; 539]
+   535 V/cm  prof.  4.30 mm  diam.  9.97 mm  volume   212 mm3  garanti [142 ; 299]
+   700 V/cm  prof.  3.36 mm  diam.  8.12 mm  volume   106 mm3  garanti [68 ; 153]
+   900 V/cm  prof.  2.63 mm  diam.  6.70 mm  volume    55 mm3  garanti [35 ; 81]
+   417 V/cm  prof.  5.32 mm  diam. 11.98 mm  volume   389 mm3  garanti [269 ; 536]
+   457 V/cm  prof.  4.94 mm  diam. 11.21 mm  volume   313 mm3  garanti [214 ; 434]
+   484 V/cm  prof.  4.69 mm  diam. 10.74 mm  volume   272 mm3  garanti [184 ; 380]
+
+temps total 3151 s
+exit 0
