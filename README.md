@@ -58,7 +58,9 @@ Miklavčič et al., Sci. Rep. 14 (2024) 32063, https://doi.org/10.1038/s41598-02
 
 ## Citation
 
-The DOI of the archived code is added here after the first release.
+Code (all versions): https://doi.org/10.5281/zenodo.24128342
+
+This version (1.0.0): https://doi.org/10.5281/zenodo.24128343
 
 ## Licence
 
