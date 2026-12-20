@@ -2,7 +2,7 @@
 
 Code of the article
 
-> H. Talleb, "Guaranteed bounds on the lesion volume in finite element models of cardiac pulsed field ablation", Computer Methods and Programs in Biomedicine (submitted).
+> H. Talleb, "Guaranteed bounds on the lesion volume in finite element models of cardiac pulsed field ablation", manuscript submitted for publication.
 
 The model is the axisymmetric electroquasistatic problem of a focal pulsed field ablation catheter in contact with the
 myocardium, with a conductivity that increases with the electric field. The code computes an upper and a lower bound of
