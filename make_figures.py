@@ -199,7 +199,36 @@ def fig6():
     fig.tight_layout(); fig.savefig(os.path.join(OUT, "fig6_uncertainty.png")); plt.close(fig)
 
 
+def fig7():
+    C = json.load(open(os.path.join(HERE, "results", "oesophagus_results.json")))["cases"]
+    C = [c for c in C if c["sig_fat"] == 0.043]
+    cur = [19.0, 22.0, 25.0]; cols = {19.0: BLUE, 22.0: GREEN, 25.0: RED}
+    fig, ax = plt.subplots(1, 2, figsize=fsize(7.0))
+    a = ax[0]
+    for I in cur:
+        cs = sorted([c for c in C if c["I"] == I], key=lambda c: c["d_fat_mm"])
+        a.semilogy([c["d_fat_mm"] for c in cs], [c["Emax_oes_Vcm"] for c in cs], "o-", color=cols[I], ms=3.5, label=f"{I:.0f} A")
+    for th in (535, 1070, 1500):
+        a.axhline(th, color=GREY, lw=0.7, ls="--"); a.text(4.55, th*1.03, f"{th} V/cm", va="bottom", ha="right", fontsize=7, color=GREY)
+    a.set_xlabel("fat thickness (mm)"); a.set_ylabel("maximal field in the\noesophageal wall (V/cm)")
+    a.set_xticks([0, 1, 2, 3, 4]); a.set_xlim(-0.2, 4.6); a.legend(frameon=False); lab(a, "(a)", x=-0.26)
+    b = ax[1]
+    sty = {"535": ("-", "s"), "1070": ("--", "o"), "1500": (":", "^")}
+    for k, (ls, mk) in sty.items():
+        for I in (19.0, 25.0):
+            cs = sorted([c for c in C if c["I"] == I], key=lambda c: c["d_fat_mm"])
+            b.semilogy([c["d_fat_mm"] for c in cs], [c["levels"][k]["vol_hi_mm3"] for c in cs], ls=ls, marker=mk, color=cols[I], ms=3.5,
+                       label=f"{k} V/cm, {I:.0f} A")
+    b.axhline(1.0, color=GREY, lw=0.7, ls="-."); b.text(4.85, 1.08, "1 mm$^3$", va="bottom", ha="right", fontsize=7, color=GREY)
+    b.set_xlabel("fat thickness (mm)"); b.set_ylabel("guaranteed upper bound of the\nexposed volume (mm$^3$)")
+    b.set_xticks([0, 1, 2, 3, 4]); b.set_xlim(-0.2, 4.9); b.set_ylim(0.03, 3e4); b.legend(frameon=False, fontsize=6.5, ncol=2, loc="upper right"); lab(b, "(b)", x=-0.24)
+    for x in ax:
+        x.grid(True, which="major", alpha=0.25, lw=0.5)
+        for sp in ("top", "right"): x.spines[sp].set_visible(False)
+    fig.tight_layout(); fig.savefig(os.path.join(OUT, "fig7_oesophagus.png")); plt.close(fig)
+
+
 if __name__ == "__main__":
-    which = sys.argv[1:] or ["1", "2", "3", "4", "5", "6"]
+    which = sys.argv[1:] or ["1", "2", "3", "4", "5", "6", "7"]
     for k in which:
-        {"1": fig1, "2": fig2, "3": fig3, "4": fig4, "5": fig5, "6": fig6}[k](); print("figure", k, "ok")
+        {"1": fig1, "2": fig2, "3": fig3, "4": fig4, "5": fig5, "6": fig6, "7": fig7}[k](); print("figure", k, "ok")

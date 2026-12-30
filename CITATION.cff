@@ -6,8 +6,7 @@ authors:
     given-names: Hakeim
     orcid: "https://orcid.org/0000-0002-2734-6242"
     affiliation: "Sorbonne Université, CNRS, Laboratoire de Génie Electrique et Electronique de Paris, 75252, Paris, France ; Université Paris-Saclay, CentraleSupélec, CNRS, Laboratoire de Génie Electrique et Electronique de Paris, 91192, Gif-sur-Yvette, France"
-version: 1.0.0
-date-released: 2026-11-11
+version: 1.1.0
+date-released: 2026-12-30
 license: MIT
 repository-code: "https://github.com/tallebhakeim/pfa-guaranteed-lesion-volume"
-doi: 10.5281/zenodo.24128343

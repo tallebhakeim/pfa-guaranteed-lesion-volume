@@ -1,5 +1,6 @@
 """Quick check (about one minute): solves the first level of the reference case (22 A, nominal law) and of the
 linear case, checks the properties that make the bounds valid, and compares with the stored results of the article.
+It then does the same for one oesophagus case (22 A, 1 mm of fat).
 Exit code 0 if every check passes."""
 import os, sys, json
 import numpy as np
@@ -44,4 +45,22 @@ for tag, A in [("ref", 2.3), ("linear", 1.0)]:
         Rlo, Rhi = V.V0**2/(4*np.pi*U), V.V0**2/(4*np.pi*L); hh = ref["history"][-1]
         check("[linear] stored impedance interval inside the interval of this coarse mesh",
               Rlo <= hh["R_lo_ohm"] and hh["R_hi_ohm"] <= Rhi, f"[{hh['R_lo_ohm']:.3f}; {hh['R_hi_ohm']:.3f}] in [{Rlo:.2f}; {Rhi:.2f}] ohm")
+# oesophagus case of Section 4.6: 22 A, 1 mm of fat, first level at the stored electrode potential
+import oesophagus_runs as O
+st = json.load(open(os.path.join(HERE, "oesophagus_runs", "res_d1_I22.json")))
+O.configure(1.0); V.V0 = float(st["V0"])
+law = V.Law(0.35, 2.3)
+P, T = V.build_mesh(0.3e-3, 5e-3); m = V.Mesh(P, T)
+pr, du, loc, L, cross = V.solve_all(m, law, 8)
+U = pr["U"]; h = st["history"][0]; fin = st["history"][-1]
+check("[oesophagus] lower bound <= upper bound", L <= U, f"L = {L:.6f}, U = {U:.6f} W/rad")
+if m.nt == h["nt"]:
+    check("[oesophagus] same bounds as the stored level 0", abs(U-h["U"]) <= 1e-6*abs(U) and abs(L-h["L"]) <= 1e-6*abs(U),
+          f"U {U:.8f}/{h['U']:.8f}, L {L:.8f}/{h['L']:.8f}")
+else:
+    print(f"NOTE [oesophagus] the mesh differs from the stored one ({m.nt} vs {h['nt']} triangles): values not compared")
+for th, o in zip(O.LEVELS, fin["oes"]):
+    e = O.exposed(m, pr["E"], th*100.0, U-L, m.in_oes, O.SIG_OES)
+    check(f"[oesophagus] {th} V/cm: finest computed volume below the bound of this coarse mesh", o["vol"] <= e["hi"],
+          f"{o['vol']:.1f} <= {e['hi']:.0f} mm3")
 print("ALL CHECKS PASS" if ok else "SOME CHECKS FAILED"); sys.exit(0 if ok else 1)
