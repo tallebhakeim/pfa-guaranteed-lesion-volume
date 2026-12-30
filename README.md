@@ -68,6 +68,8 @@ results of version 1.0.0 are unchanged.
 
 Code (all versions): https://doi.org/10.5281/zenodo.24128342
 
+This version (1.1.0): https://doi.org/10.5281/zenodo.25787257
+
 ## Licence
 
 MIT (see `LICENSE`).
